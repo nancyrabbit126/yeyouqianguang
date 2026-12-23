@@ -1,0 +1,76 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#101c29"><title>野有浅光 · 视觉小说</title>
+<link rel="preload" as="image" media="(min-width:701px)" href="cover.webp">
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}html,body{margin:0;background:#101b28;color:#fffaf2;height:100%;overflow:hidden}body{--gold:#efd6ad;--serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",serif;font:16px system-ui,sans-serif}button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:11px;letter-spacing:.1em;touch-action:manipulation}button:hover{color:var(--gold)}svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.45;stroke-linecap:round;stroke-linejoin:round;flex:none}[hidden]{display:none!important}
+section{position:fixed;inset:0;isolation:isolate}#home{background:linear-gradient(90deg,#07132294,transparent 66%),linear-gradient(0deg,#09142566,transparent 43%),url(cover.webp) 65% center/cover}
+header{position:absolute;inset:max(20px,env(safe-area-inset-top)) 3.6vw auto;display:flex;align-items:center;justify-content:space-between;z-index:2;font-size:14px;text-shadow:0 1px 6px #102134}
+.brand{display:flex;align-items:center;gap:12px;letter-spacing:.32em}.floret{height:33px;width:33px;color:var(--gold);stroke-width:1}
+nav{display:flex;align-items:center;gap:14px}#home header button{background:#0e1e3038;border:1px solid #fffbf44a;border-radius:50%;padding:10px;backdrop-filter:blur(10px)}
+main{position:absolute;left:8.4vw;top:49%;transform:translateY(-50%);text-shadow:0 4px 20px #10203477}
+small{font:13px Georgia,serif;letter-spacing:.34em;color:var(--gold);display:flex;align-items:center;gap:16px}small:before{content:'';width:43px;height:1px;background:currentColor}
+h1{font:400 clamp(58px,min(7.7vw,14vh),156px)/1.22 var(--serif);letter-spacing:.075em;margin:20px 0 22px -.035em}blockquote{margin:0 0 6.8vh -.35em;font:clamp(17px,1.48vw,27px)/1.8 var(--serif);letter-spacing:.16em}
+#start{font:600 19px var(--serif);padding:0 36px;height:58px;min-width:236px;letter-spacing:.24em;color:#1d2a36;background:linear-gradient(115deg,#f9ecd4,#edd1a7);border-radius:60px;box-shadow:0 6px 32px #0d192644;gap:17px}#start:hover{filter:brightness(1.09)}#start svg{width:23px;height:23px}#resume{font-size:14px;margin-top:15px;color:#edd9bb}
+footer{position:absolute;bottom:max(5%,env(safe-area-inset-bottom));left:8.4vw;display:flex;align-items:center;gap:23px}footer button{padding:10px 0;letter-spacing:.17em;font:17px var(--serif);gap:12px}footer svg{color:var(--gold)}footer i{height:16px;border-left:1px solid #ffffff55}
+#reader{background:#0d1823;display:flex;flex-direction:column;cursor:pointer;user-select:none;touch-action:pan-y}#reader header{inset:0 0 auto;padding:max(10px,env(safe-area-inset-top)) 3vw 36px;background:linear-gradient(#07101bd4,transparent);pointer-events:none}#reader header button{pointer-events:auto}#reader nav{gap:0}#chapter{font-family:var(--serif);font-size:17px}
+#stage{overflow:hidden;flex:1;min-height:0;position:relative;display:flex;justify-content:center}#haze{position:absolute;inset:-5%;background-size:cover;background-position:center;filter:blur(35px) brightness(.52);z-index:-1}#art{width:100%;height:100%;object-fit:contain;position:absolute;mask-image:linear-gradient(0deg,transparent,#000 14%)}#stage:after{content:'';position:absolute;inset:auto 0 -1px;height:19%;background:linear-gradient(transparent,#0d1823)}
+#words{position:relative;width:min(92%,1000px);margin:0 auto;padding:0 2vw;background:#0d1823}#words:before{content:"";display:block;height:1px;background:linear-gradient(90deg,transparent,#edcea988,transparent)}
+#para{font:var(--size,22px)/1.85 var(--serif);letter-spacing:.06em;min-height:5.55em;margin:18px 0 6px;max-height:41vh;overflow:auto;user-select:text}
+.bar{display:flex;align-items:center;color:#e7d6be;gap:13px;font-size:14px;padding-bottom:max(13px,env(safe-area-inset-bottom))}.bar button{padding:10px 0}.bar input{flex:1;min-width:20px;accent-color:#eccda1;height:4px;cursor:pointer}.bar span{font:14px Georgia;letter-spacing:.08em}.bar button:disabled{opacity:.35}
+dialog{background:#122130f5;color:#fffaf2;border:1px solid #ead8bb45;width:min(880px,94%);height:min(84dvh,820px);border-radius:18px;padding:0 25px 25px;overscroll-behavior:contain}dialog::backdrop{background:#041020a6;backdrop-filter:blur(14px)}h2{position:sticky;top:0;z-index:2;background:#122130;display:flex;justify-content:space-between;align-items:center;margin:0;padding:17px 0;font:25px var(--serif);letter-spacing:.12em}.ch{width:100%;border-top:1px solid #ffffff22;justify-content:flex-start;padding:17px 5px;font:18px var(--serif)}.ch span{color:var(--gold);width:6em;font-size:15px}.ch em{margin-left:auto;font:14px Georgia;color:var(--gold)}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.grid button{padding:0}.grid img{width:100%;border-radius:5px;aspect-ratio:1.5;object-fit:cover}h3{font:18px var(--serif);color:var(--gold)}
+#zoom{background:#070f18f7;z-index:6;display:grid;grid-template-rows:minmax(0,1fr) auto}#big{width:100%;height:100%;min-height:0;object-fit:contain;cursor:pointer}#zoom nav{justify-content:center;padding:6px 0 max(12px,env(safe-area-inset-bottom))}#closeBig{position:absolute;right:12px;top:16px;background:#10213499;border-radius:50%}
+@media(max-aspect-ratio: 4/5){
+#home{background:linear-gradient(0deg,#081727 2%,#0c192dd9 26%,transparent 61%),url(cover.webp) 80% top/auto 78% no-repeat,#081727}
+main{top:auto;transform:none;bottom:17%;left:8vw}h1{font-size:min(17vw,10vh);margin:13px 0}blockquote{font-size:4vw;margin-bottom:3.4vh}small{font-size:11px}#start{height:50px;min-width:205px;font-size:17px}footer{bottom:5.5%}footer button{font-size:16px}header{inset:max(15px,env(safe-area-inset-top)) 5vw auto}
+#reader header{align-items:flex-start;padding:8px 1vw 30px}#reader header button{padding:10px 8px}#chapter{position:absolute;top:52px;left:4vw;font-size:16px}#stage{margin-top:0}#art{mask-image:none}#words{width:94%}#para{min-height:7.4em;font-size:var(--size,18px);line-height:1.72;margin:12px 0} .bar{gap:8px;font-size:13px}.bar span{font-size:12px}.grid{grid-template-columns:repeat(2,1fr)}dialog{padding:0 14px 20px}.ch{font-size:16px;letter-spacing:0;gap:2px}.ch span{width:5.4em;font-size:14px}
+}
+@media(max-height:540px) and (orientation:landscape){main{top:46%}h1{font-size:12vh;margin:10px 0}blockquote{margin-bottom:4vh;font-size:16px}#start{height:42px;font-size:16px;min-width:180px}footer{bottom:2%}#home header{top:6px}#para{font-size:var(--size,16px);min-height:3em;line-height:1.5;margin:5px 0;max-height:30vh}.bar{padding:0}#reader header{padding:2px 2vw 15px}#resume{display:inline;margin-left:10px}}
+
+html,body,body *{-webkit-tap-highlight-color:rgba(0,0,0,0)!important}
+#reader,#reader *,button,img{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-user-drag:none}
+#reader #para{user-select:none;-webkit-user-select:none}
+#reader ::selection{background:transparent}
+button:focus:not(:focus-visible){outline:none}
+button:focus-visible{outline:2px solid var(--gold)}
+#reader{touch-action:pan-y pinch-zoom}
+#art:not([src]),#big:not([src]){visibility:hidden}
+@media(max-width:700px){
+#home{background-image:linear-gradient(0deg,#081727 2%,#0c192dd9 26%,transparent 61%),url(small.webp);background-size:cover,cover;background-position:center,80% center}
+#haze{filter:blur(19px) brightness(.48);inset:-12%}
+#reader header{padding-top:max(7px,env(safe-area-inset-top))}
+#chapter{top:calc(47px + env(safe-area-inset-top))}
+#words{padding:0 3vw}
+#para{font-size:var(--size,18px);line-height:1.65;letter-spacing:.035em}
+}
+@media(max-width:700px) and (max-aspect-ratio:4/5){
+#home{background-size:cover,auto 76%;background-position:center,80% top;background-repeat:no-repeat}
+#stage{padding-top:0}
+#art{height:min(100%,80vw);align-self:center;object-fit:cover;object-position:center;mask-image:linear-gradient(transparent,#000 6%,#000 94%,transparent)}
+}
+@media(max-height:540px) and (orientation:landscape){
+#reader{flex-direction:row;align-items:stretch}
+#stage{flex:1.1}
+#words{width:46%;padding:0 2vw;display:flex;flex-direction:column;justify-content:center;padding-top:50px}
+#para{max-height:calc(100dvh - 114px);font-size:var(--size,16px)}
+.bar{gap:6px;font-size:12px}.bar span{font-size:11px}
+#chapter{position:static;font-size:14px}
+}
+</style></head>
+<body>
+<svg style="position:absolute;width:0;height:0"><defs>
+<path id="petal" d="M20 20C4 3 36 3 20 20Z"/>
+<g id="flower"><use href="#petal"/><use href="#petal" transform="rotate(72 20 20)"/><use href="#petal" transform="rotate(144 20 20)"/><use href="#petal" transform="rotate(216 20 20)"/><use href="#petal" transform="rotate(288 20 20)"/><circle cx="20" cy="20" r="17" stroke-dasharray="2 3"/></g>
+<path id="screen" d="M3 9V3H9M15 3H21V9M3 15V21H9M15 21H21V15"/>
+<path id="book" d="M12 6Q8 3 2 5V20Q7 18 12 21Q17 18 22 20V5Q16 3 12 6V21"/>
+<path id="list" d="M3 5H5M9 5H21M3 12H5M9 12H21M3 19H5M9 19H21"/>
+<g id="photo"><rect x="2" y="3" width="20" height="18" rx="3"/><circle cx="8" cy="9" r="2"/><path d="M3 18L9 13L12 16L17 10L22 16"/></g>
+<path id="x" d="M5 5L19 19M19 5L5 19"/>
+<path id="house" d="M2 11L12 2L22 11M5 9V21H19V9M10 21V14H14V21"/>
+</defs></svg>
+<section id="home"><header><div class="brand"><svg class="floret" viewBox="0 0 40 40"><use href="#flower"/></svg>视觉小说</div><button data-icon="screen" onclick="full()" aria-label="全屏阅读"></button></header>
+<main><small>LIGHT IN THE WILD</small><h1>野有浅光</h1><blockquote>“傅与野，你要不要和我结婚？”</blockquote><button id="start" data-icon="book" onclick="readAt(pos)"><span id="label">开始阅读</span></button><div id="resume" hidden></div></main>
+<footer><button data-icon="list" onclick="menu()">章节目录</button><i></i><button data-icon="photo" onclick="menu(true)">CG 画廊</button></footer></section>
+<section hidden id="reader"><header><nav><button data-icon="house" aria-label="返回封面" onclick="back()"></button><button id="chapter" onclick="menu()"></button></nav><nav><button data-icon="list" aria-label="目录" onclick="menu()"></button><button data-icon="photo" aria-label="画廊" onclick="menu(true)"></button><button onclick="font()" aria-label="切换字号">Aa</button><button data-icon="screen" aria-label="查看原画" onclick="view()"></button></nav></header>
+<div id="stage"><div id="haze"></div><img id="art" alt="剧情插画"></div><div id="words"><div id="para" aria-live="polite"></div><div class="bar"><button id="prev" onclick="move(-1)">上一页</button><input type="range" id="seek" aria-label="阅读进度" min="0" oninput="readAt(+this.value)"><span id="num"></span><button id="next" onclick="move(1)">下一页</button></div></div></section>
+<dialog id="modal"><h2><span id="heading"></span><button data-icon="x" aria-label="关闭" onclick="modal.close()"></button></h2><div id="items"></div></dialog>
+<section hidden id="zoom"><img id="big" alt="剧情原画" onclick="unzoom()"><button id="closeBig" data-icon="x" aria-label="关闭" onclick="unzoom()"></button><nav id="znav"><button onclick="rotate(-1)">上一幅</button><button id="jump" onclick="goScene()"></button><button onclick="rotate(1)">下一幅</button></nav></section>
+<script defer src="story.js"></script><script defer src="app.js"></script></body></html>
